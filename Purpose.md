@@ -36,7 +36,7 @@ There are a zillion of tags copied from the sources, for reference purpose.
 
 ***
 
-Note to self (is this all?):
+Note to self (is this enough?):
 ```bash
 git remote update --prune
 git push --all --tags origin
