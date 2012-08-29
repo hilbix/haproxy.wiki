@@ -38,7 +38,7 @@ There are a zillion of tags copied from the sources, for reference purpose.
 
 Note to self (is this all?):
 ```bash
-git remote update
-git push --all origin
+git remote update --prune
+git push --all --tags origin
 ```
-This repo is not automatically updated (yet).  Note that I cannot use `--mirror`, as two repos shall be combined.
+This repo is not automatically updated (yet).  Note that I cannot use `--mirror` on the sources, as two repos shall be combined.
