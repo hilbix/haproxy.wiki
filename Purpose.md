@@ -23,6 +23,10 @@ upstream  http://git.1wt.eu/git/haproxy.git (fetch)
 ```
 (origin pointing to GitHub and unneccessary push targets removed for clarity)
 
+## Tags
+
+There are a zillion of tags copied from the sources, for reference purpose.
+
 ***
 
 Note to self:
