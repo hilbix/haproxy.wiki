@@ -1,5 +1,5 @@
 For HaProxy there are stable mirrors on GitHub.  And there are dev mirrors on GitHub.
-But apparently there is no mirror tracking both, the stable and the dev branch, within one single repo, such that you can easily diff, see the commit graph, etc. (Compare: Re-invented wheels, improved variant 99, with only a single corner.)
+But apparently there is no mirror tracking both, the stable and the dev branch, within one single repo, such that you can easily diff, see the commit graph, etc. (This here can be compared to re-invent wheels, as an improved variant, with only a single corner this time.)
 
 ## Branches
 
