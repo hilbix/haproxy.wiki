@@ -1,7 +1,14 @@
-For HaProxy there are stable mirrors on GitHub.  And there are dev mirror on GitHub.
-But apparently there is no mirror tracking both, the stable and the dev branch, within one single repo, such that you can easily diff, see the commit graph, etc.
+For HaProxy there are stable mirrors on GitHub.  And there are dev mirrors on GitHub.
+But apparently there is no mirror tracking both, the stable and the dev branch, within one single repo, such that you can easily diff, see the commit graph, etc. (Compare: Re-invented wheels, improved variant 99, with only a single corner.)
 
 ## Branches
+
+Only the master branches are copied here:
+
+- "master" tracks the master of stable
+- "dev" tracks the master of the development
+
+If you think the other branches are of interest, leave me a note, but I have no good idea yet on how to automate pushing arbitrary branches.
 
 ```bash
 $ git branch -avv
@@ -29,9 +36,9 @@ There are a zillion of tags copied from the sources, for reference purpose.
 
 ***
 
-Note to self:
+Note to self (is this all?):
 ```bash
 git remote update
 git push --all origin
 ```
-This repo is not automatically updated (yet).
+This repo is not automatically updated (yet).  Note that I cannot use `--mirror`, as two repos shall be combined.
