@@ -1,7 +1,7 @@
 For HaProxy there are stable mirrors on GitHub.  And there are dev mirror on GitHub.
 But apparently there is no mirror tracking both, the stable and the dev branch, within one single repo, such that you can easily diff, see the commit graph, etc.
 
-Branches:
+## Branches
 
 ```bash
 $ git branch -avv
@@ -14,16 +14,16 @@ $ git branch -avv
 ```
 (origin pointing to GitHub removed for clarity)
 
-Sources:
+## Sources
 
 ```bash
 $ git remote -v
 stable    http://git.1wt.eu/git/haproxy-1.4.git (fetch)
-stable    http://git.1wt.eu/git/haproxy-1.4.git (push)
 upstream  http://git.1wt.eu/git/haproxy.git (fetch)
-upstream  http://git.1wt.eu/git/haproxy.git (push)
 ```
-(origin pointing to GitHub removed for clarity)
+(origin pointing to GitHub and unneccessary push targets removed for clarity)
+
+***
 
 Note to self:
 ```bash
