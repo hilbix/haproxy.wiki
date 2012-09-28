@@ -1,6 +1,16 @@
 For HaProxy there are stable mirrors on GitHub.  And there are dev mirrors on GitHub.
 But apparently there is no mirror tracking both, the stable and the dev branch, within one single repo, such that you can easily diff, see the commit graph, etc. (This here can be compared to re-inventing wheels, this time an improved variant with only a single corner.)
 
+## How to use
+
+To download the `packed-refs` and see all branches at my side, you can do
+
+```bash
+git clone --mirror https://github.com/hilbix/haproxy.git
+```
+
+I am not sure what happens with this all if you fork this on GitHub.
+
 ## Branches
 
 Only the master branches are copied here:
@@ -34,11 +44,12 @@ upstream  http://git.1wt.eu/git/haproxy.git (fetch)
 
 There are a zillion of tags copied from the sources, for reference purpose.
 
-***
+## Automatic updates
 
-Note to self:
+One of my hosts essentially runs following each day now via CRON:
 ```bash
 git remote update --prune
 git push --mirror origin
 ```
-This repo is not automatically updated (yet).  Note that I cannot use `--mirror` on the sources, as two repos shall be combined.  However you can do `git clone --mirror https://github.com/hilbix/haproxy.git` to download the `packed-refs` and see my branches this way.
+
+Note that I cannot use `--mirror` on the sources, as two repos shall be combined.
