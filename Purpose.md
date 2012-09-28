@@ -36,10 +36,9 @@ There are a zillion of tags copied from the sources, for reference purpose.
 
 ***
 
-Note to self (is this enough?):
+Note to self:
 ```bash
 git remote update --prune
-git push --all --tags origin
 git push --mirror origin
 ```
 This repo is not automatically updated (yet).  Note that I cannot use `--mirror` on the sources, as two repos shall be combined.  However you can do `git clone --mirror https://github.com/hilbix/haproxy.git` to download the `packed-refs` and see my branches this way.
