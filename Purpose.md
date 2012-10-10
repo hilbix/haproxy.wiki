@@ -1,2 +1,15 @@
-For HaProxy there are stable mirrors on GitHub.  And there are dev mirrors on GitHub.
-But apparently there is no mirror tracking both, the stable and the dev branch, within one single repo, such that you can easily diff, see the commit graph, etc. (This here can be compared to re-inventing wheels, this time an improved variant with only a single corner.)
+This tracks the two GIT HaProxy-repositories stable and development within one single combined repository.
+
+This way you can easily use diff, see commit graphs, etc.
+
+You can see this here as re-inventing the wheels, this time an improved variant with only a single corner. ;)
+
+## Rationale
+
+Most mirrors are more or less manually updated.  And the HaProxy upstream GIT server sometimes is a bit slow.  Having an always near to current available mirror on GitHub seemed for me to be a good idea.
+
+So I poked around in GitHub looking for some suitable mirrors, but was not able to finde one.  Thanks to GIT it's easy to provide one.
+
+HTH
+-Tino
+
