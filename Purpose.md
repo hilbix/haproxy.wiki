@@ -1,6 +1,6 @@
 This tracks the two GIT HaProxy-repositories stable and development within one single combined repository.
 
-This way you can easily use diff, see commit graphs, etc.
+This way you can easily use diff, see commit graphs, etc.  Example: https://github.com/hilbix/haproxy/branches
 
 You can see this here as re-inventing the wheels, this time an improved variant with only a single corner. ;)
 
