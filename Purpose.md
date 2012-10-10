@@ -43,13 +43,3 @@ upstream  http://git.1wt.eu/git/haproxy.git (fetch)
 ## Tags
 
 There are a zillion of tags copied from the sources, for reference purpose.
-
-## Automatic updates
-
-One of my hosts essentially runs following each day now via CRON:
-```bash
-git remote update --prune
-git push --mirror origin
-```
-
-Note that I cannot use `--mirror` on the sources, as two repos shall be combined.
