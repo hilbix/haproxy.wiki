@@ -1,8 +1,16 @@
 If nothing breaks, one of my hosts essentially runs following each day now via CRON to keep this mirror here updated:
 
 ```bash
+git checkout -q "`git rev-parse HEAD`"
 git remote update --prune
+git for-each-ref --shell --format='git update-ref %(refname:short) %(upstream:short)' refs/heads | bash
 git push --mirror origin
 ```
-
 Note that I cannot use --mirror on the sources, as two repos shall be combined.
+
+Explained:
+
+- First: Move away the currently checked from the current branch, such that the `update-ref` can be safely be used
+- Second: Pull all remotes
+- Third: Move the refs (branches) to their tracking position.  This works as we are in detached head state (see First:)
+- Last: Push this to GitHub
