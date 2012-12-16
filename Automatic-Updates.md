@@ -3,7 +3,7 @@ If nothing breaks, one of my hosts essentially runs following each day now via C
 ```bash
 git checkout -q "`git rev-parse HEAD`"
 git remote update --prune
-git for-each-ref --shell --format='git update-ref %(refname) %(upstream:short)' refs/heads | bash
+git for-each-ref --shell --format='[ -z %(upstream:short) ] || git update-ref %(refname) %(upstream:short)' refs/heads | bash
 git push --mirror origin
 ```
 Note that I cannot use --mirror on the sources, as two repos shall be combined.
