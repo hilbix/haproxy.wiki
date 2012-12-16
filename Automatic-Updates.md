@@ -14,3 +14,6 @@ Explained:
 - Second: Pull all remotes
 - Third: Move the refs (branches) to their tracking position.  This works as we are in detached head state (see First:)
 - Last: Push this to GitHub
+
+Notes:
+* Stopped working between 2012-11-14 and 2012-12-16 because I moved this to another machine and forgot to run it via cron
