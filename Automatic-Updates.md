@@ -10,7 +10,7 @@ Note that I cannot use --mirror on the sources, as two repos shall be combined.
 
 Explained:
 
-- First: Move away the currently checked from the current branch, such that the `update-ref` can safely be used
+- First: Move away the currently checked from the current branch, such that the `update-ref` can be used safely
 - Second: Pull all remotes
 - Third: Move the refs (branches) to their tracking position.  This works as we are in detached head state (see First:)
 - Last: Push this to GitHub
