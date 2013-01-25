@@ -10,8 +10,9 @@ I am not sure what happens with this all if you fork this on GitHub.
 
 Only the master branches are copied here:
 
-- "master" tracks the master of stable
-- "dev" tracks the master of the development
+- "master" (automatically) tracks the master of stable
+- "dev" (automatically) tracks the master of the development
+- "dev-ancestor" (manually) tracks the parental commit where "dev" was forked from "master"
 
 If you think the other branches are of interest, leave me a note, but I have no good idea yet on how to automate pushing arbitrary branches.
 
