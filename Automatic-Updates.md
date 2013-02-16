@@ -1,5 +1,7 @@
 The automatic mirroring is done via https://github.com/hilbix/mirror2git/ now.
 
+For the GIT source which are mirrored please see "Sources" section of [How to use](How-to-use).
+
 ***
 
 # Historic notes
