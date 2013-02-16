@@ -1,3 +1,9 @@
+The automatic mirroring is done via https://github.com/hilbix/mirror2git/ now.
+
+***
+
+# Historic notes
+
 If nothing breaks, one of my hosts essentially runs following each day now via CRON to keep this mirror here updated:
 
 ```bash
