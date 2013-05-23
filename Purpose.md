@@ -11,3 +11,7 @@ Most mirrors are more or less manually updated.  And the HaProxy upstream GIT se
 So I poked around in GitHub looking for some suitable mirrors, but was not able to finde one.  Thanks to GIT it's easy to provide one myself.
 
 As HaProxy is Free Software the most easy way was to put this repo on GitHub, too.
+
+# Notes
+
+HaProxy is a marvellous piece of software, and if correctly used it can even save the day, without anybody noticing: HaProxy completely stays out of sight and does it's great job behind the scenes.  This mirror here is meant to be helpful, but it is neither official nor endorsed by HaProxy's author [Willy Tarreau](http://haproxy.1wt.eu/);  All left to say is, thank you for HaProxy.
