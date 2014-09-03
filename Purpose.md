@@ -1,3 +1,5 @@
+> Update 2014-09-03: There now is a perhaps better haproxy mirror on GitHub at https://github.com/haproxy/
+
 This tracks the two GIT HaProxy-repositories stable and development within one single combined repository.
 
 This way you can easily use diff, see commit graphs, etc.  Example: https://github.com/hilbix/haproxy/branches
