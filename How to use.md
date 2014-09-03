@@ -22,6 +22,8 @@ Only the master branches are copied here:
 - "base13" is the merge base between "dev" and "haproxy13"
 - Please ignore old branches "master" (replaced by "haproxy14") and "dev-ancestor" (replaced by "base14").  I will decide what will happen to them in future.
 
+All branches, except "stable", are usally fast-forward, as long as upstream is fast-forward.  "stable" is non-fast-forward if a new haproxy is released (updated manually with a few weeks delay until I come around to do change the tracking at my side).
+
 If you think the other branches are of interest, leave me a note, but I have no good idea yet on how to automate pushing arbitrary branches.
 
 ```text
