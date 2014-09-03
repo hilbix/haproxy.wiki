@@ -47,7 +47,7 @@ $ git branch -avv
   remotes/upstream/horms-rebased7 12ed6f9 Teach socket_cache about wildcard addresses
   remotes/upstream/master         9dc1c61 BUG/CRITICAL: http: don't update msg->sov once data start to leave the buffer
 ```
-(origin pointing to GitHub removed for clarity)
+(origin pointing to GitHub removed for clarity, last update 2014-09-03)
 
 ## Sources
 
@@ -59,7 +59,7 @@ stable14        http://git.1wt.eu/git/haproxy-1.4.git (fetch)
 stable15        http://git.1wt.eu/git/haproxy-1.5.git (fetch)
 upstream        http://git.1wt.eu/git/haproxy.git (fetch)
 ```
-(origin pointing to GitHub and unneccessary push targets removed for clarity)
+(origin pointing to GitHub and unneccessary push targets removed for clarity, last update 2014-09-03)
 
 ## Tags
 
