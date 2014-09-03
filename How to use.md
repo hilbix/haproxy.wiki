@@ -12,7 +12,7 @@ I am not sure what happens with this all if you fork this on GitHub.
 
 Only the master branches are copied here:
 
-- "stable" (automatically) tracks "master" of stable
+- "stable" (automatically) tracks "master" of the latest stable (currently 1.5)
 - "dev" (automatically) tracks "master" of the development
 - "haproxy15" (automatically) tracks "master" of haproxy 1.5
 - "haproxy14" (automatically) tracks "master" of haproxy 1.4
