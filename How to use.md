@@ -22,7 +22,7 @@ Only the master branches are copied here:
 
 If you think the other branches are of interest, leave me a note, but I have no good idea yet on how to automate pushing arbitrary branches.
 
-```bash
+```text
 $ git branch -avv
 * (no branch)                     5fdd77d [RELEASE] Released version 1.4.6
   base13                          beb05ae [RELEASE] Released version 1.3.18
@@ -51,8 +51,7 @@ $ git branch -avv
 
 ## Sources
 
-```bash
-$ git remote -v
+```text
 $ git remote -v
 stable13        http://git.1wt.eu/git/haproxy-1.3.git (fetch)
 stable14        http://git.1wt.eu/git/haproxy-1.4.git (fetch)
