@@ -12,15 +12,15 @@ I am not sure what happens with this all if you fork this on GitHub.
 
 Only the master branches are copied here:
 
-- "stable" (automatically) tracks the master of stable
-- "dev" (automatically) tracks the master of the development
-- "haproxy15" tracks haproxy 1.5
-- "haproxy14" tracks haproxy 1.4
-- "haproxy13" tracks haproxy 1.3
-- "base15" is the merge base between dev and haproxy 1.5
-- "base14" is the merge base between dev and haproxy 1.4
-- "base13" is the merge base between dev and haproxy 1.3
-- Please ignore old branches "master" and "dev-ancestor".  I am undecided what will happen to them in future.
+- "stable" (automatically) tracks "master" of stable
+- "dev" (automatically) tracks "master" of the development
+- "haproxy15" (automatically) tracks "master" of haproxy 1.5
+- "haproxy14" (automatically) tracks "master" of haproxy 1.4
+- "haproxy13" (automatically) tracks "master" of haproxy 1.3
+- "base15" is the merge base between "dev" and "haproxy15"
+- "base14" is the merge base between "dev" and "haproxy14"
+- "base13" is the merge base between "dev" and "haproxy13"
+- Please ignore old branches "master" and "dev-ancestor".  I will decide what will happen to them in future.
 
 If you think the other branches are of interest, leave me a note, but I have no good idea yet on how to automate pushing arbitrary branches.
 
