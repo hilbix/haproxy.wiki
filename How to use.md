@@ -20,7 +20,7 @@ Only the master branches are copied here:
 - "base15" is the merge base between "dev" and "haproxy15"
 - "base14" is the merge base between "dev" and "haproxy14"
 - "base13" is the merge base between "dev" and "haproxy13"
-- Please ignore old branches "master" and "dev-ancestor".  I will decide what will happen to them in future.
+- Please ignore old branches "master" (replaced by "haproxy14") and "dev-ancestor" (replaced by "base14").  I will decide what will happen to them in future.
 
 If you think the other branches are of interest, leave me a note, but I have no good idea yet on how to automate pushing arbitrary branches.
 
