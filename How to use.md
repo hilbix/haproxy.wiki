@@ -1,3 +1,5 @@
+> Update 2014-09-03: There now is a perhaps better haproxy mirror on GitHub at https://github.com/haproxy/
+
 To download the `packed-refs` and see all branches at my side, you can do
 
 ```bash
