@@ -1,4 +1,4 @@
-Update 2015-01: My machine doing the automatic update broke.  I am currently in the process to replace it.  Takes some time (weeks).  Sorry.
+Update 2015-01: My machine doing the automatic update broke.  I am currently in the process to replace it.  Takes some time (weeks).  Sorry.  
 Update 2017-01: I am still in the process of finding a replacement.  Really.  It just has a too low priority, sorry!
 
 For pages see sidebar ============================================>>>>>
